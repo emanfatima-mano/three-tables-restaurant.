@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Three Tables — A Culinary Passport</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Inter:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-country="pakistan">
+
+  <!-- ===== NAV ===== -->
+  <header class="site-header">
+    <div class="brand">
+      <span class="brand-mark">三</span>
+      <span class="brand-text">Three&nbsp;Tables</span>
+    </div>
+    <p class="brand-tagline">a culinary passport — Lahore · Beijing · Roma</p>
+  </header>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero">
+    <div class="hero-copy">
+      <p class="eyebrow">No. 04 Canal Walk, Lahore — open daily 12:00–23:30</p>
+      <h1 class="hero-title">One menu.<br>Three borders<br>crossed at the table.</h1>
+      <p class="hero-sub">We don't fuse cuisines — we keep them honest. Pick a passport stamp below and the room changes color with the country: emerald and gold for Pakistan, lacquer red for China, fresco green for Italy.</p>
+      <a href="#menu" class="hero-cta">View the menus ↓</a>
+    </div>
+    <div class="hero-stamps" aria-hidden="true">
+      <div class="stamp-orbit stamp-pk">Pak</div>
+      <div class="stamp-orbit stamp-cn">China</div>
+      <div class="stamp-orbit stamp-it">Italy</div>
+    </div>
+  </section>
+
+  <!-- ===== TABS ===== -->
+  <nav class="passport" id="menu">
+    <button class="stamp-btn" data-country="pakistan" aria-pressed="true">
+      <span class="stamp-flag">Pakistani</span>
+      <span class="stamp-name">Pakistan</span>
+      <span class="stamp-sub">Lahori &amp; Karachi kitchen</span>
+    </button>
+    <button class="stamp-btn" data-country="china" aria-pressed="false">
+      <span class="stamp-flag">Chinese</span>
+      <span class="stamp-name">China</span>
+      <span class="stamp-sub">Sichuan &amp; Cantonese wok</span>
+    </button>
+    <button class="stamp-btn" data-country="italy" aria-pressed="false">
+      <span class="stamp-flag">🇮talian</span>
+      <span class="stamp-name">Italy</span>
+      <span class="stamp-sub">Roman &amp; Tuscan table</span>
+    </button>
+  </nav>
+
+  <!-- ===== MENUS ===== -->
+  <main>
+
+    <!-- PAKISTAN -->
+    <section class="menu-panel" data-panel="pakistan">
+      <div class="panel-head">
+        <span class="panel-eyebrow">Stamp 01 / Lahore Gate</span>
+        <h2 class="panel-title">پاکستانی دسترخوان<br><span>The Pakistani Table</span></h2>
+        <p class="panel-note">Slow-cooked over charcoal and clay, finished with hand-ground garam masala. Spice level marked with chili icons.</p>
+      </div>
+      <div class="dish-grid" id="grid-pakistan"></div>
+    </section>
+
+    <!-- CHINA -->
+    <section class="menu-panel" data-panel="china" hidden>
+      <div class="panel-head">
+        <span class="panel-eyebrow">Stamp 02 / Beijing Gate</span>
+        <h2 class="panel-title">中式餐桌<br><span>The Chinese Table</span></h2>
+        <p class="panel-note">Wok-fired to order, balancing the five flavors — sour, sweet, bitter, savory, salty — in every dish.</p>
+      </div>
+      <div class="dish-grid" id="grid-china"></div>
+    </section>
+
+    <!-- ITALY -->
+    <section class="menu-panel" data-panel="italy" hidden>
+      <div class="panel-head">
+        <span class="panel-eyebrow">Stamp 03 / Roma Gate</span>
+        <h2 class="panel-title">La Tavola Italiana<br><span>The Italian Table</span></h2>
+        <p class="panel-note">Imported flour, San Marzano tomatoes, and a wood-fired oven brought in stone by stone from Naples.</p>
+      </div>
+      <div class="dish-grid" id="grid-italy"></div>
+    </section>
+
+  </main>
+
+  <!-- ===== DISH MODAL ===== -->
+  <div class="dish-modal" id="dishModal" hidden>
+    <div class="dish-modal-card">
+      <button class="modal-close" id="modalClose" aria-label="Close">✕</button>
+      <img id="modalImg" src="" alt="">
+      <div class="modal-body">
+        <span class="modal-eyebrow" id="modalCountry"></span>
+        <h3 id="modalName"></h3>
+        <p id="modalDesc"></p>
+        <div class="modal-meta">
+          <span id="modalSpice"></span>
+          <span id="modalPrice"></span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div>
+        <span class="brand-mark">三</span>
+        <p>Three Tables Restaurant<br>No. 04 Canal Walk, Lahore, Pakistan</p>
+      </div>
+      <div>
+        <p class="footer-label">Hours</p>
+        <p>Mon–Sun · 12:00 PM – 11:30 PM</p>
+      </div>
+      <div>
+        <p class="footer-label">Reservations</p>
+        <p>+92&nbsp;300&nbsp;1234567<br>hello@threetables.pk</p>
+      </div>
+    </div>
+    <p class="footer-bottom">© 2026 Three Tables — Portfolio concept design, built for showcase purposes.</p>
+  </footer>
+
+<script src="dishes.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
